@@ -1,3 +1,16 @@
 # Port Scanner
 
-This is the boilerplate for the Port Scanner project. Instructions for building your project can be found at https://www.freecodecamp.org/learn/information-security/information-security-projects/port-scanner
+A freeCodeCamp Information Security learning project: scan open ports on a host, built with Python.
+
+## Features
+
+- Scan a range of ports on a target host or IP
+- Report open ports with optional verbose output
+
+## Tech
+
+- Python
+
+## Status
+
+Learning project completed for the freeCodeCamp Information Security certification. Original boilerplate: freeCodeCamp.
